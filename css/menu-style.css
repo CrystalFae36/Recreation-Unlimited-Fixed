@@ -1,0 +1,175 @@
+/* Base Reset and Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6, p, a {
+    font-family: Helvetica, sans-serif;
+}
+
+body {
+    font-family: Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* --- Navigation Container --- */
+.navbar-container {
+    background-color: #3C7A27;
+}
+
+.navbar {
+    display: flex;
+    /* Main Flexbox setting: Icon (left) and Links (right) */
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 20px;
+    width:100%;
+    height:10;
+}
+
+/* --- Left Side: Brand/Icon --- */
+.navbar-brand img {
+    width:75px;
+    display: block;
+}
+
+/* --- Right Side: Navigation Links (Desktop) --- */
+.nav-links {
+    display: flex;
+    justify-content: flex-end; /* Align links to the right */
+    align-items: center;
+    font-size:14pt;
+}
+
+.nav-links > li {
+    position: relative;
+}
+
+.nav-links a {
+    display: block;
+    padding: 15px 15px;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #2f661d;
+    color: #ffcc00;
+}
+
+/* --- Dropdown Styling (Desktop) --- */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #2f661d;
+    min-width: 180px;
+    z-index: 10;
+}
+
+.dropdown:hover .submenu {
+    display: block; 
+}
+
+.submenu a {
+    padding: 10px 20px;
+}
+
+.submenu li:hover a {
+    background-color: #285718;
+}
+
+/* --- Hamburger Icon (Hidden on Desktop) --- */
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none; 
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.donate-button{
+    margin-left:5px;
+    padding: 15px;
+    background-color:#CCC749;
+    border:none;
+    box-shadow:none;
+    font-size:14pt;
+    color:#6D6A0C;
+    cursor:pointer;
+}
+
+/* ==================================== */
+/* --- Mobile/Tablet Responsiveness --- */
+/* ==================================== */
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-wrap: wrap; /* Allow the nav-links to drop below the brand/hamburger */
+        padding: 0 20px;
+    }
+
+    /* Show the hamburger icon */
+    .hamburger {
+        display: block; 
+        padding: 15px 0;
+    }
+
+    /* Navigation Links (Mobile) */
+    .nav-links {
+        /* On mobile, the links take full width and stack vertically */
+        flex-direction: column;
+        width: 100%;
+        max-height: 0; /* Initially hidden */
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+        background-color: #3C7A27; 
+        text-align: center;
+        /* Position links below the brand/hamburger by setting width to 100% */
+        order: 1; /* Force nav-links to the second row in the flex container */
+    }
+
+    .nav-links > li {
+        width: 100%;
+    }
+    
+    /* Toggle menu open: Checkbox state controls visibility */
+    #menu-toggle:checked ~ .nav-links {
+        max-height: 500px; /* Must be larger than total link height */
+    }
+
+    /* Mobile Dropdowns */
+    .submenu {
+        position: static; /* Stack naturally below parent */
+        width: 100%;
+        display: none; /* Hide by default, show with JS 'active' class */
+        background-color: #2f661d;
+    }
+
+    /* JavaScript 'active' class for mobile submenu toggle */
+    .dropdown.active .submenu {
+        display: block;
+    }
+
+    .donate-button{
+        display:hidden;
+    }
+}

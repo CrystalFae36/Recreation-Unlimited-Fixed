@@ -1,0 +1,203 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #ff8800;
+}
+
+html { height: 100%; }
+
+body {
+  min-height: 100%;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+  height: 100%;
+  width: 100%;
+}
+
+/* --- Floating Button (elongated) --- */
+#accessibility-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: background-color 0.3s, transform 0.2s;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#accessibility-btn:hover {
+  background-color: #a80e0e;
+  transform: scale(1.05);
+}
+
+/* --- Popup Modal --- */
+#accessibility-popup {
+  display: none;
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  padding: 15px;
+  z-index: 999;
+}
+
+#accessibility-popup h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.accessibility-option {
+  margin-bottom: 10px;
+}
+
+.accessibility-option button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: white;
+  font-size: 14px;
+}
+
+
+/* --- dark Mode --- */
+.dark-mode {
+  
+}
+
+/* --- Large Text --- */
+.large-text .top-text{
+  font-size: 12em !important;
+}
+.large-text .slogan{
+  font-size: 4em;
+}
+.large-text a{
+  font-size: 1.5em;
+}
+.large-text h1{
+  font-size: 3em;
+}
+.large-text .dream{
+  font-size: 5em;
+}
+ .large-text .home-page-mission-background-text{
+  font-size: 2.5em;
+ }
+  .large-text .home-page-mission-background-title{
+  font-size: 2.2em;
+ }
+ .large-text .GNF{
+   font-size: 4em;
+ }
+ .large-text .happen-label{
+  font-size: 6em;
+ }
+ .large-text .tom{
+   font-size: 2em;
+ }
+ .large-text .camper-reviews-title{
+   font-size: 2.2em;
+ }
+  .large-text .review-text{
+   font-size: 1.4em;
+ }
+ .large-text .review-name{
+   font-size: 2.5em;
+ }
+ .large-text .history{
+  font-size: 1.8em;
+ }
+/* --- dyslexia --- */
+.dyslexia,
+.dyslexia *{
+    font-family: 'Courier New', Courier, monospace !important;
+}
+
+.dyslexia .midnav a{
+  font-size: em;
+}
+
+.Large-Mouse,
+.Large-Mouse *{
+  cursor: url("../images/50px\ light.png"), auto !important;
+}
+
+.Large-Mouse-Cont,
+.Large-Mouse-Cont *{
+  cursor: url("../images/50px\ dark.png"), auto !important;
+}
+
+#move{
+    aspect-ratio: 500;
+    position: fixed;
+}
+
+#move2{
+    aspect-ratio: 500;
+    position: fixed;
+}
+
+#move3{
+    aspect-ratio: 500;
+    position: fixed;
+}
+
+#move4{
+    aspect-ratio: 500;
+    position: fixed;
+}
+
+.top{
+    background-color: black;
+     transform: translate( -40%,-105%);
+    height: 1000px;
+    z-index: 99;
+    opacity: .5;
+}
+
+.bottom{
+    background-color: black;
+     transform: translate( -40%,6%);
+    height: 1000px;
+    z-index: 99;
+    opacity: .5;
+}
+
+.back-color{
+    background: linear-gradient(
+        to right,
+        #fff59f,
+        #ff8800
+    ) ;
+    transform: translate( -30%,-500%);
+    height: 10px;
+    z-index: 100;
+}
+
+.back-color2{
+    background: linear-gradient(
+        to right,
+        #fff3ad,
+        #ff8800
+    ) ;
+    transform: translate( -30%,500%);
+    height: 10px;
+    z-index: 100;
+}
+
